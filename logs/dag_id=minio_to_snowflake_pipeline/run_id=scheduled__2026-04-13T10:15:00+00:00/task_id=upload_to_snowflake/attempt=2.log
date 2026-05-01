@@ -1,0 +1,85 @@
+[2026-04-13T10:23:02.772+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-13T10:23:02.807+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: minio_to_snowflake_pipeline.upload_to_snowflake scheduled__2026-04-13T10:15:00+00:00 [queued]>
+[2026-04-13T10:23:02.815+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: minio_to_snowflake_pipeline.upload_to_snowflake scheduled__2026-04-13T10:15:00+00:00 [queued]>
+[2026-04-13T10:23:02.816+0000] {taskinstance.py:2306} INFO - Starting attempt 2 of 2
+[2026-04-13T10:23:02.830+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): upload_to_snowflake> on 2026-04-13 10:15:00+00:00
+[2026-04-13T10:23:02.839+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'minio_to_snowflake_pipeline', 'upload_to_snowflake', 'scheduled__2026-04-13T10:15:00+00:00', '--job-id', '199', '--raw', '--subdir', 'DAGS_FOLDER/minio_to_snowflack.py', '--cfg-path', '/tmp/tmpnf89ng65']
+[2026-04-13T10:23:02.842+0000] {standard_task_runner.py:91} INFO - Job 199: Subtask upload_to_snowflake
+[2026-04-13T10:23:02.843+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=663) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-13T10:23:02.844+0000] {standard_task_runner.py:64} INFO - Started process 676 to run task
+[2026-04-13T10:23:02.911+0000] {task_command.py:426} INFO - Running <TaskInstance: minio_to_snowflake_pipeline.upload_to_snowflake scheduled__2026-04-13T10:15:00+00:00 [running]> on host 8c9bab356b53
+[2026-04-13T10:23:03.056+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='minio_to_snowflake_pipeline' AIRFLOW_CTX_TASK_ID='upload_to_snowflake' AIRFLOW_CTX_EXECUTION_DATE='2026-04-13T10:15:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-04-13T10:15:00+00:00'
+[2026-04-13T10:23:03.058+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-13T10:23:03.101+0000] {logging_mixin.py:188} INFO - Files received from XCom: ['/opt/***/data/minio_downloads/1776075447.json', '/opt/***/data/minio_downloads/1776075457.json', '/opt/***/data/minio_downloads/1776075465.json', '/opt/***/data/minio_downloads/1776075474.json', '/opt/***/data/minio_downloads/1776075484.json', '/opt/***/data/minio_downloads/1776075494.json', '/opt/***/data/minio_downloads/1776075503.json', '/opt/***/data/minio_downloads/1776075514.json', '/opt/***/data/minio_downloads/1776075523.json', '/opt/***/data/minio_downloads/1776075532.json', '/opt/***/data/minio_downloads/1776075541.json', '/opt/***/data/minio_downloads/1776075550.json', '/opt/***/data/minio_downloads/1776075559.json', '/opt/***/data/minio_downloads/1776075568.json', '/opt/***/data/minio_downloads/1776075577.json', '/opt/***/data/minio_downloads/1776075587.json', '/opt/***/data/minio_downloads/1776075597.json', '/opt/***/data/minio_downloads/1776075450.json', '/opt/***/data/minio_downloads/1776075459.json', '/opt/***/data/minio_downloads/1776075467.json', '/opt/***/data/minio_downloads/1776075477.json', '/opt/***/data/minio_downloads/1776075486.json', '/opt/***/data/minio_downloads/1776075497.json', '/opt/***/data/minio_downloads/1776075506.json', '/opt/***/data/minio_downloads/1776075516.json', '/opt/***/data/minio_downloads/1776075525.json', '/opt/***/data/minio_downloads/1776075534.json', '/opt/***/data/minio_downloads/1776075543.json', '/opt/***/data/minio_downloads/1776075552.json', '/opt/***/data/minio_downloads/1776075561.json', '/opt/***/data/minio_downloads/1776075570.json', '/opt/***/data/minio_downloads/1776075579.json', '/opt/***/data/minio_downloads/1776075589.json', '/opt/***/data/minio_downloads/1776075603.json', '/opt/***/data/minio_downloads/1776075450.json', '/opt/***/data/minio_downloads/1776075458.json', '/opt/***/data/minio_downloads/1776075467.json', '/opt/***/data/minio_downloads/1776075477.json', '/opt/***/data/minio_downloads/1776075486.json', '/opt/***/data/minio_downloads/1776075496.json', '/opt/***/data/minio_downloads/1776075505.json', '/opt/***/data/minio_downloads/1776075516.json', '/opt/***/data/minio_downloads/1776075524.json', '/opt/***/data/minio_downloads/1776075533.json', '/opt/***/data/minio_downloads/1776075542.json', '/opt/***/data/minio_downloads/1776075551.json', '/opt/***/data/minio_downloads/1776075560.json', '/opt/***/data/minio_downloads/1776075569.json', '/opt/***/data/minio_downloads/1776075579.json', '/opt/***/data/minio_downloads/1776075589.json', '/opt/***/data/minio_downloads/1776075601.json', '/opt/***/data/minio_downloads/1776075448.json', '/opt/***/data/minio_downloads/1776075457.json', '/opt/***/data/minio_downloads/1776075466.json', '/opt/***/data/minio_downloads/1776075474.json', '/opt/***/data/minio_downloads/1776075485.json', '/opt/***/data/minio_downloads/1776075495.json', '/opt/***/data/minio_downloads/1776075504.json', '/opt/***/data/minio_downloads/1776075514.json', '/opt/***/data/minio_downloads/1776075524.json', '/opt/***/data/minio_downloads/1776075532.json', '/opt/***/data/minio_downloads/1776075541.json', '/opt/***/data/minio_downloads/1776075550.json', '/opt/***/data/minio_downloads/1776075559.json', '/opt/***/data/minio_downloads/1776075568.json', '/opt/***/data/minio_downloads/1776075577.json', '/opt/***/data/minio_downloads/1776075587.json', '/opt/***/data/minio_downloads/1776075599.json', '/opt/***/data/minio_downloads/1776075449.json', '/opt/***/data/minio_downloads/1776075458.json', '/opt/***/data/minio_downloads/1776075466.json', '/opt/***/data/minio_downloads/1776075476.json', '/opt/***/data/minio_downloads/1776075485.json', '/opt/***/data/minio_downloads/1776075495.json', '/opt/***/data/minio_downloads/1776075505.json', '/opt/***/data/minio_downloads/1776075515.json', '/opt/***/data/minio_downloads/1776075524.json', '/opt/***/data/minio_downloads/1776075533.json', '/opt/***/data/minio_downloads/1776075542.json', '/opt/***/data/minio_downloads/1776075551.json', '/opt/***/data/minio_downloads/1776075560.json', '/opt/***/data/minio_downloads/1776075569.json', '/opt/***/data/minio_downloads/1776075578.json', '/opt/***/data/minio_downloads/1776075588.json', '/opt/***/data/minio_downloads/1776075600.json']
+[2026-04-13T10:23:03.107+0000] {connection.py:408} INFO - Snowflake Connector for Python Version: 3.11.0, Python Version: 3.12.4, Platform: Linux-6.12.76-linuxkit-x86_64-with-glibc2.36
+[2026-04-13T10:23:03.109+0000] {connection.py:1258} INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+[2026-04-13T10:23:04.274+0000] {cursor.py:1149} INFO - Number of results in first chunk: 1
+[2026-04-13T10:23:04.404+0000] {cursor.py:1149} INFO - Number of results in first chunk: 1
+[2026-04-13T10:23:04.407+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075447.json
+[2026-04-13T10:23:09.217+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075457.json
+[2026-04-13T10:23:09.503+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075465.json
+[2026-04-13T10:23:09.792+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075474.json
+[2026-04-13T10:23:10.065+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075484.json
+[2026-04-13T10:23:10.319+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075494.json
+[2026-04-13T10:23:10.603+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075503.json
+[2026-04-13T10:23:10.914+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075514.json
+[2026-04-13T10:23:11.206+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075523.json
+[2026-04-13T10:23:11.536+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075532.json
+[2026-04-13T10:23:11.813+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075541.json
+[2026-04-13T10:23:12.129+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075550.json
+[2026-04-13T10:23:12.432+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075559.json
+[2026-04-13T10:23:12.719+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075568.json
+[2026-04-13T10:23:13.041+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075577.json
+[2026-04-13T10:23:13.678+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075587.json
+[2026-04-13T10:23:14.712+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075597.json
+[2026-04-13T10:23:15.538+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075450.json
+[2026-04-13T10:23:16.126+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075459.json
+[2026-04-13T10:23:16.471+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075467.json
+[2026-04-13T10:23:17.203+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075477.json
+[2026-04-13T10:23:17.982+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075486.json
+[2026-04-13T10:23:18.358+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075497.json
+[2026-04-13T10:23:18.715+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075506.json
+[2026-04-13T10:23:19.066+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075516.json
+[2026-04-13T10:23:19.421+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075525.json
+[2026-04-13T10:23:20.090+0000] {logging_mixin.py:188} INFO - Uploading: /opt/***/data/minio_downloads/1776075534.json
+[2026-04-13T10:23:20.767+0000] {local_task_job_runner.py:124} ERROR - Received SIGTERM. Terminating subprocesses
+[2026-04-13T10:23:20.770+0000] {process_utils.py:132} INFO - Sending 15 to group 676. PIDs of all processes in the group: [676]
+[2026-04-13T10:23:20.771+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 676
+[2026-04-13T10:23:20.772+0000] {taskinstance.py:2611} ERROR - Received SIGTERM. Terminating subprocesses.
+[2026-04-13T10:23:20.773+0000] {connection.py:773} INFO - closed
+[2026-04-13T10:23:20.875+0000] {connection.py:779} INFO - No async queries seem to be running, deleting session
+[2026-04-13T10:23:20.990+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-13T10:23:21.013+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/minio_to_snowflack.py", line 85, in upload_to_snowflake
+    cur.execute(f"PUT file://{f} @%{SNOWFLAKE_TABLE} AUTO_COMPRESS=TRUE")
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/cursor.py", line 1046, in execute
+    sf_file_transfer_agent.execute()
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/file_transfer_agent.py", line 436, in execute
+    self.transfer(self._file_metadata)
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/file_transfer_agent.py", line 652, in transfer
+    cv_main_thread.wait()
+  File "/usr/local/lib/python3.12/threading.py", line 355, in wait
+    waiter.acquire()
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 2613, in signal_handler
+    raise AirflowTaskTerminated("Task received SIGTERM signal")
+airflow.exceptions.AirflowTaskTerminated: Task received SIGTERM signal
+[2026-04-13T10:23:21.023+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=minio_to_snowflake_pipeline, task_id=upload_to_snowflake, run_id=scheduled__2026-04-13T10:15:00+00:00, execution_date=20260413T101500, start_date=20260413T102302, end_date=20260413T102321
+[2026-04-13T10:23:21.078+0000] {process_utils.py:80} INFO - Process psutil.Process(pid=676, status='terminated', exitcode=2, started='10:23:02') (676) terminated with exit code 2
+[2026-04-13T10:23:21.079+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 143
+[2026-04-13T10:23:21.115+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check

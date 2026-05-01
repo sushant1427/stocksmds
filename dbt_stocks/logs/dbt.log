@@ -1,0 +1,34 @@
+[0m16:12:48.358414 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78454467ae40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x784543d91e50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7845436cbed0>]}
+
+
+============================== 16:12:48.363080 | 74ccfbb4-2237-405c-978a-65f973cb6de1 ==============================
+[0m16:12:48.363080 [info ] [MainThread]: Running with dbt=1.11.7
+[0m16:12:48.363688 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'no_print': 'None', 'version_check': 'True', 'static_parser': 'True', 'invocation_command': 'dbt init dbt_stocks', 'log_format': 'default', 'quiet': 'False', 'log_path': 'logs', 'printer_width': '80', 'profiles_dir': '/home/sush/.dbt', 'fail_fast': 'False', 'write_json': 'True', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'partial_parse': 'True', 'introspect': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True'}
+[0m16:12:48.376857 [info ] [MainThread]: Creating dbt configuration folder at /home/sush/.dbt
+[0m16:12:48.378386 [debug] [MainThread]: Starter project path: /home/sush/anaconda3/lib/python3.13/site-packages/dbt/include/starter_project
+[0m16:12:48.381386 [info ] [MainThread]: 
+Your new dbt project "dbt_stocks" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:12:48.381839 [info ] [MainThread]: Setting up your profile.
+[0m16:13:09.639397 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:13:09.639947 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:13:09.640345 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:17:03.330396 [info ] [MainThread]: Profile dbt_stocks written to /home/sush/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m16:17:03.333054 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 255.0328, "process_in_blocks": "256960", "process_kernel_time": 0.321202, "process_mem_max_rss": "213428", "process_out_blocks": "80", "process_user_time": 2.142375}
+[0m16:17:03.335722 [debug] [MainThread]: Command `dbt init` succeeded at 16:17:03.335099 after 255.04 seconds
+[0m16:17:03.336710 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x784525f7e2c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7845437639b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7845261a2cf0>]}
+[0m16:17:03.337991 [debug] [MainThread]: Flushing usage events
+[0m16:17:08.743649 [debug] [MainThread]: An error was encountered while trying to flush usage events
