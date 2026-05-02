@@ -1,2 +1,22 @@
-logs/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables (VERY IMPORTANT)
+.env
+
+# Logs
 *.log
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
